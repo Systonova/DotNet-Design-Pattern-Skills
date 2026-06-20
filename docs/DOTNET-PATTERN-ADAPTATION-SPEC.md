@@ -30,7 +30,8 @@ skills/dotnet-pattern-<category>-<name>/
 ```
 
 `<category>` is one of `core`, `creational`, `structural`, `behavioral`,
-`architectural`. Names are kebab-case, ≤ 64 chars.
+`architectural`, `principles` (SOLID), `foundations` (OOP + UML). Names are
+kebab-case, ≤ 64 chars.
 
 ## 3. Frontmatter (REQUIRED, exact format)
 
@@ -137,8 +138,21 @@ Each skill MUST cover every sub-lesson the course lists for its pattern:
 - architectural-unit-of-work: Unit of Work over `DbContext.SaveChanges`; coordinating
   multiple repositories in one transaction.
 
+- principles-* (SOLID): each principle gets its own skill — its definition, the
+  smell it fixes, a WRONG-then-RIGHT C# refactor, how it enables the patterns, and
+  the design patterns most associated with it. solid-overview ties the five together.
+- foundations-*: oop-pillars covers encapsulation, abstraction, inheritance, AND
+  polymorphism (all four) in C#; composition-over-inheritance covers composition vs
+  inheritance, the Fragile Base Class Problem, and "favor composition"; uml covers
+  class diagrams and the relationship arrows (association, aggregation, composition,
+  inheritance/generalization, realization/implementation, dependency) used to draw
+  the patterns.
+
 All other skills cover their single named pattern fully (intent, structure,
 participants, classic + idiomatic implementation, .NET-in-the-wild, anti-patterns).
+
+These skills round out the package beyond the GoF catalog so it also matches the
+freeCodeCamp "Master Design Patterns & SOLID Principles in C#" OOP course scope.
 
 ## 8. Skill inventory (the ONLY valid cross-reference targets)
 
@@ -178,6 +192,19 @@ architectural:
 - dotnet-pattern-architectural-dependency-injection
 - dotnet-pattern-architectural-repository
 - dotnet-pattern-architectural-unit-of-work
+
+principles (SOLID):
+- dotnet-pattern-principles-solid-overview
+- dotnet-pattern-principles-single-responsibility
+- dotnet-pattern-principles-open-closed
+- dotnet-pattern-principles-liskov-substitution
+- dotnet-pattern-principles-interface-segregation
+- dotnet-pattern-principles-dependency-inversion
+
+foundations (OOP + UML):
+- dotnet-pattern-foundations-oop-pillars
+- dotnet-pattern-foundations-composition-over-inheritance
+- dotnet-pattern-foundations-uml
 
 ## 9. Catalogs to keep in sync when adding/removing a skill
 

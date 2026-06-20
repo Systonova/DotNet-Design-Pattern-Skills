@@ -1,7 +1,7 @@
 {
   "name": "@systonova/dotnet-design-pattern-skills",
-  "version": "1.0.0",
-  "description": "27 deterministic Claude AI skills for the Gang-of-Four and related design patterns in C# 13 / .NET 10",
+  "version": "1.1.0",
+  "description": "36 deterministic Claude AI skills for object-oriented design in C# 13 / .NET 10: GoF patterns, SOLID principles, and OOP foundations",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -48,7 +48,16 @@
       { "name": "dotnet-pattern-behavioral-memento", "path": "./skills/dotnet-pattern-behavioral-memento" },
       { "name": "dotnet-pattern-architectural-dependency-injection", "path": "./skills/dotnet-pattern-architectural-dependency-injection" },
       { "name": "dotnet-pattern-architectural-repository", "path": "./skills/dotnet-pattern-architectural-repository" },
-      { "name": "dotnet-pattern-architectural-unit-of-work", "path": "./skills/dotnet-pattern-architectural-unit-of-work" }
+      { "name": "dotnet-pattern-architectural-unit-of-work", "path": "./skills/dotnet-pattern-architectural-unit-of-work" },
+      { "name": "dotnet-pattern-principles-solid-overview", "path": "./skills/dotnet-pattern-principles-solid-overview" },
+      { "name": "dotnet-pattern-principles-single-responsibility", "path": "./skills/dotnet-pattern-principles-single-responsibility" },
+      { "name": "dotnet-pattern-principles-open-closed", "path": "./skills/dotnet-pattern-principles-open-closed" },
+      { "name": "dotnet-pattern-principles-liskov-substitution", "path": "./skills/dotnet-pattern-principles-liskov-substitution" },
+      { "name": "dotnet-pattern-principles-interface-segregation", "path": "./skills/dotnet-pattern-principles-interface-segregation" },
+      { "name": "dotnet-pattern-principles-dependency-inversion", "path": "./skills/dotnet-pattern-principles-dependency-inversion" },
+      { "name": "dotnet-pattern-foundations-oop-pillars", "path": "./skills/dotnet-pattern-foundations-oop-pillars" },
+      { "name": "dotnet-pattern-foundations-composition-over-inheritance", "path": "./skills/dotnet-pattern-foundations-composition-over-inheritance" },
+      { "name": "dotnet-pattern-foundations-uml", "path": "./skills/dotnet-pattern-foundations-uml" }
     ]
   }
 }

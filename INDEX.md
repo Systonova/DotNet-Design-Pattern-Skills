@@ -13,7 +13,9 @@ C# 13 / .NET 10, mirroring the
 | **structural** | 7 | Composition: adapter, facade, decorator, bridge, composite, flyweight, proxy |
 | **behavioral** | 11 | Interaction: iterator, observer, CoR, state, template method, command, visitor, strategy, interpreter, mediator, memento |
 | **architectural** | 3 | DI / IoC, Repository, Unit of Work |
-| **Total** | **27** | |
+| **principles** | 6 | SOLID: overview + SRP, OCP, LSP, ISP, DIP |
+| **foundations** | 3 | Four pillars of OOP, composition over inheritance, UML |
+| **Total** | **36** | |
 
 All skills live flat under `skills/<name>/` for Claude Code plugin auto-discovery.
 
@@ -68,6 +70,25 @@ All skills live flat under `skills/<name>/` for Claude Code plugin auto-discover
 | `dotnet-pattern-architectural-dependency-injection` | Inverting control of dependencies; constructor/property/method injection; `IServiceCollection`, lifetimes (Singleton/Scoped/Transient) |
 | `dotnet-pattern-architectural-repository` | Abstracting data access behind a collection-like interface; Repository and Generic Repository over EF Core |
 | `dotnet-pattern-architectural-unit-of-work` | Coordinating multiple repository changes in one transaction; over `DbContext.SaveChanges` |
+
+## Principles : SOLID (6)
+
+| Skill | Use when |
+|-------|----------|
+| `dotnet-pattern-principles-solid-overview` | Learning what SOLID is, which principle a code smell violates, or how SOLID enables the GoF patterns |
+| `dotnet-pattern-principles-single-responsibility` | A class has more than one reason to change; splitting a god class into focused responsibilities (SRP) |
+| `dotnet-pattern-principles-open-closed` | A growing `switch`/`if-else` you must edit for every new type; extending behavior without modifying tested code (OCP) |
+| `dotnet-pattern-principles-liskov-substitution` | A subclass breaks code that works with the base type; Rectangle/Square, `NotSupportedException` overrides (LSP) |
+| `dotnet-pattern-principles-interface-segregation` | A fat interface forces classes to implement methods they do not use; splitting into role interfaces (ISP) |
+| `dotnet-pattern-principles-dependency-inversion` | High-level code `new`s concrete low-level types; depending on abstractions (DIP, the principle behind DI) |
+
+## Foundations : OOP + UML (3)
+
+| Skill | Use when |
+|-------|----------|
+| `dotnet-pattern-foundations-oop-pillars` | Encapsulation, abstraction, inheritance, polymorphism in C#; abstract class vs interface, property vs field, virtual vs sealed |
+| `dotnet-pattern-foundations-composition-over-inheritance` | Choosing has-a over is-a; the Fragile Base Class Problem; refactoring brittle inheritance to composition |
+| `dotnet-pattern-foundations-uml` | Reading or drawing UML class diagrams; association vs aggregation vs composition vs inheritance arrows; Mermaid/PlantUML |
 
 ## Discovery
 

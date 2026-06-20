@@ -3,17 +3,21 @@
 ![Claude Code Ready](https://img.shields.io/badge/Claude_Code-Ready-blue?style=flat-square)
 ![C#](https://img.shields.io/badge/C%23-13-239120?style=flat-square)
 ![.NET](https://img.shields.io/badge/.NET-10-512BD4?style=flat-square)
-![Skills](https://img.shields.io/badge/Skills-27-green?style=flat-square)
+![Skills](https://img.shields.io/badge/Skills-36-green?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
 ![Agent Skills](https://img.shields.io/badge/agent--skills-compatible-purple?style=flat-square)
 
-**27 deterministic Claude AI skills for the Gang-of-Four and related design patterns in C# 13 / .NET 10.**
+**36 deterministic Claude AI skills for object-oriented design in C# 13 / .NET 10.**
 
 Covers **every pattern** in the
 [DotNetTutorials Design Patterns course](https://dotnettutorials.net/course/dot-net-design-patterns/):
 all five Creational patterns, all seven Structural patterns, all eleven Behavioral
 patterns, plus the architectural patterns the course adds — Dependency Injection /
-Inversion of Control, Repository / Generic Repository, and Unit of Work.
+Inversion of Control, Repository / Generic Repository, and Unit of Work. It also
+covers the full OOP-design foundation taught in the freeCodeCamp
+[Master Design Patterns & SOLID Principles in C#](https://www.youtube.com/watch?v=rylaiB2uH2A)
+course: the five **SOLID** principles, the four **pillars of OOP**, **composition over
+inheritance**, and **UML** class diagrams.
 
 Each skill teaches the **classic GoF form** and the **idiomatic-.NET form** (Strategy as
 `Func<>`, Observer as `IObservable<T>`/`event`, Iterator as `yield`, Singleton as a DI
@@ -48,7 +52,9 @@ Func<decimal, decimal> tenPercentOff = total => total * 0.9m;
 | **structural** | 7 | Adapter, Facade, Decorator, Bridge, Composite, Flyweight, Proxy (all 7 proxy kinds) |
 | **behavioral** | 11 | Iterator, Observer, Chain of Responsibility, State, Template Method, Command, Visitor, Strategy, Interpreter, Mediator, Memento |
 | **architectural** | 3 | Dependency Injection / IoC, Repository / Generic Repository, Unit of Work |
-| **Total** | **27** | |
+| **principles** | 6 | SOLID overview + Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion |
+| **foundations** | 3 | Four pillars of OOP, Composition over Inheritance (+ Fragile Base Class), UML class diagrams |
+| **Total** | **36** | |
 
 See [INDEX.md](INDEX.md) for the full catalog with per-skill descriptions.
 

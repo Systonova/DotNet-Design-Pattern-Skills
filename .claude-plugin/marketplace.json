@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Marketplace for the .NET Design Patterns Claude skill package.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "dotnet-design-pattern-skills",
       "source": "./",
-      "description": "27 deterministic Claude skills for the Gang-of-Four and related design patterns in C# 13 / .NET 10: every Creational, Structural, and Behavioral pattern from the DotNetTutorials course plus Dependency Injection / IoC, Repository / Generic Repository, and Unit of Work. Classic GoF form and idiomatic-.NET form for each.",
-      "version": "1.0.0",
+      "description": "36 deterministic Claude skills for object-oriented design in C# 13 / .NET 10: every Creational, Structural, and Behavioral GoF pattern from the DotNetTutorials course, plus Dependency Injection / IoC, Repository / Generic Repository, Unit of Work, the five SOLID principles, and OOP foundations (four pillars, composition over inheritance, UML). Classic GoF form and idiomatic-.NET form for each.",
+      "version": "1.1.0",
       "category": "skills",
       "strict": false
     }
