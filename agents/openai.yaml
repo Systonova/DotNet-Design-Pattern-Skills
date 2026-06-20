@@ -1,0 +1,10 @@
+# OpenAI Codex skill discovery
+# https://platform.openai.com/docs/codex/skills
+name: dotnet-design-pattern-skills
+description: >
+  27 deterministic Claude AI skills for the Gang-of-Four and related design
+  patterns in C# 13 / .NET 10. Every Creational, Structural, and Behavioral
+  pattern from the DotNetTutorials Design Patterns course, plus Dependency
+  Injection / IoC, Repository / Generic Repository, and Unit of Work. Each
+  skill teaches the classic GoF form and the idiomatic-.NET form.
+skills_directory: ./skills

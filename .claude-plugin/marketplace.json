@@ -1,0 +1,21 @@
+{
+  "name": "dotnet-design-pattern-skills",
+  "owner": {
+    "name": "Systonova",
+    "url": "https://github.com/Systonova"
+  },
+  "metadata": {
+    "description": "Marketplace for the .NET Design Patterns Claude skill package.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "dotnet-design-pattern-skills",
+      "source": "./",
+      "description": "27 deterministic Claude skills for the Gang-of-Four and related design patterns in C# 13 / .NET 10: every Creational, Structural, and Behavioral pattern from the DotNetTutorials course plus Dependency Injection / IoC, Repository / Generic Repository, and Unit of Work. Classic GoF form and idiomatic-.NET form for each.",
+      "version": "1.0.0",
+      "category": "skills",
+      "strict": false
+    }
+  ]
+}

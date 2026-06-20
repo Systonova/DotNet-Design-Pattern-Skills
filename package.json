@@ -1,0 +1,54 @@
+{
+  "name": "@systonova/dotnet-design-pattern-skills",
+  "version": "1.0.0",
+  "description": "27 deterministic Claude AI skills for the Gang-of-Four and related design patterns in C# 13 / .NET 10",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Systonova/DotNet-Design-Pattern-Skills"
+  },
+  "homepage": "https://github.com/Systonova/DotNet-Design-Pattern-Skills#readme",
+  "keywords": [
+    "agent-skills",
+    "agentskills",
+    "claude-skills",
+    "claude-code",
+    "design-patterns",
+    "gang-of-four",
+    "gof",
+    "csharp",
+    "dotnet",
+    "systonova"
+  ],
+  "agents": {
+    "skills": [
+      { "name": "dotnet-pattern-core-overview", "path": "./skills/dotnet-pattern-core-overview" },
+      { "name": "dotnet-pattern-creational-factory-method", "path": "./skills/dotnet-pattern-creational-factory-method" },
+      { "name": "dotnet-pattern-creational-abstract-factory", "path": "./skills/dotnet-pattern-creational-abstract-factory" },
+      { "name": "dotnet-pattern-creational-builder", "path": "./skills/dotnet-pattern-creational-builder" },
+      { "name": "dotnet-pattern-creational-prototype", "path": "./skills/dotnet-pattern-creational-prototype" },
+      { "name": "dotnet-pattern-creational-singleton", "path": "./skills/dotnet-pattern-creational-singleton" },
+      { "name": "dotnet-pattern-structural-adapter", "path": "./skills/dotnet-pattern-structural-adapter" },
+      { "name": "dotnet-pattern-structural-facade", "path": "./skills/dotnet-pattern-structural-facade" },
+      { "name": "dotnet-pattern-structural-decorator", "path": "./skills/dotnet-pattern-structural-decorator" },
+      { "name": "dotnet-pattern-structural-bridge", "path": "./skills/dotnet-pattern-structural-bridge" },
+      { "name": "dotnet-pattern-structural-composite", "path": "./skills/dotnet-pattern-structural-composite" },
+      { "name": "dotnet-pattern-structural-flyweight", "path": "./skills/dotnet-pattern-structural-flyweight" },
+      { "name": "dotnet-pattern-structural-proxy", "path": "./skills/dotnet-pattern-structural-proxy" },
+      { "name": "dotnet-pattern-behavioral-iterator", "path": "./skills/dotnet-pattern-behavioral-iterator" },
+      { "name": "dotnet-pattern-behavioral-observer", "path": "./skills/dotnet-pattern-behavioral-observer" },
+      { "name": "dotnet-pattern-behavioral-chain-of-responsibility", "path": "./skills/dotnet-pattern-behavioral-chain-of-responsibility" },
+      { "name": "dotnet-pattern-behavioral-state", "path": "./skills/dotnet-pattern-behavioral-state" },
+      { "name": "dotnet-pattern-behavioral-template-method", "path": "./skills/dotnet-pattern-behavioral-template-method" },
+      { "name": "dotnet-pattern-behavioral-command", "path": "./skills/dotnet-pattern-behavioral-command" },
+      { "name": "dotnet-pattern-behavioral-visitor", "path": "./skills/dotnet-pattern-behavioral-visitor" },
+      { "name": "dotnet-pattern-behavioral-strategy", "path": "./skills/dotnet-pattern-behavioral-strategy" },
+      { "name": "dotnet-pattern-behavioral-interpreter", "path": "./skills/dotnet-pattern-behavioral-interpreter" },
+      { "name": "dotnet-pattern-behavioral-mediator", "path": "./skills/dotnet-pattern-behavioral-mediator" },
+      { "name": "dotnet-pattern-behavioral-memento", "path": "./skills/dotnet-pattern-behavioral-memento" },
+      { "name": "dotnet-pattern-architectural-dependency-injection", "path": "./skills/dotnet-pattern-architectural-dependency-injection" },
+      { "name": "dotnet-pattern-architectural-repository", "path": "./skills/dotnet-pattern-architectural-repository" },
+      { "name": "dotnet-pattern-architectural-unit-of-work", "path": "./skills/dotnet-pattern-architectural-unit-of-work" }
+    ]
+  }
+}

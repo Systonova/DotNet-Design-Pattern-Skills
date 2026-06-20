@@ -1,0 +1,18 @@
+{
+  "name": "dotnet-design-pattern-skills",
+  "version": "1.0.0",
+  "description": "27 deterministic Claude skills for the Gang-of-Four and related design patterns in C# 13 / .NET 10, covering every pattern in the DotNetTutorials Design Patterns course: Creational, Structural, Behavioral, and architectural patterns (DI/IoC, Repository, Unit of Work).",
+  "author": { "name": "Systonova" },
+  "homepage": "https://github.com/Systonova/DotNet-Design-Pattern-Skills",
+  "license": "MIT",
+  "keywords": [
+    "design-patterns",
+    "gang-of-four",
+    "gof",
+    "csharp",
+    "dotnet",
+    "solid",
+    "agent-skills",
+    "claude-skills"
+  ]
+}
